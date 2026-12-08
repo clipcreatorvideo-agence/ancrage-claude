@@ -31,4 +31,3 @@
 - Le dépôt commun est cloné dans `~/ancrage-claude`. Pour changer une règle, un skill ou un agent POUR LES TROIS : modifier les fichiers dans `~/ancrage-claude/plugins/ancrage/` (jamais dans `~/.claude/plugins/cache`). Le hook pousse tout seul après la réponse ; les deux autres reçoivent la modif à leur session suivante.
 - Avant de modifier le commun, demander l'accord de l'associé : ça part chez tout le monde.
 - Jamais dans le dépôt : mots de passe, tokens, e-mails perso, données de couples (le hook bloque les secrets évidents). Journal : `~/.claude/ancrage/sync.log`.
-- test-sync
