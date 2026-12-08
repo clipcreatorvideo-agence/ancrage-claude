@@ -10,7 +10,7 @@ Plugin Claude Code partagé par Matéo, Marius et Nathan : mêmes règles, même
    ```
 2. **Dans Claude Code**, tape ces deux commandes :
    ```
-   /plugin marketplace add OWNER/ancrage-claude
+   /plugin marketplace add clipcreatorvideo-agence/ancrage-claude
    /plugin install ancrage@ancrage-studio
    ```
 3. **Redémarre Claude Code**, puis demande : `état Ancrage`. Claude doit répondre avec le statut du collectif.
