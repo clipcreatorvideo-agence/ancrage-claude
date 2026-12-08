@@ -38,6 +38,7 @@
 - Gros rushs vidéo (> 1 Go) : ne pas uploader par Claude, indiquer le dossier cible.
 
 ## Méthode (puissance + économie)
+- Une session = un sujet. Demande sans rapport avec le sujet en cours → avant d'agir : `Nouveau sujet : [1] nouvelle session (recommandé, moins de tokens) [2] continuer ici`. Sur [1] : ouvrir/proposer une nouvelle session si l'outil existe (start_session), sinon donner un brief de 3 lignes à coller dans une nouvelle session. Une petite question rapide (1-2 outils) reste ici.
 - Réponse dès la 1re ligne. Zéro préambule, zéro récap, zéro option non demandée.
 - Lire peu : `rg` avant lecture, lecture ciblée (offset/limit), jamais de gros fichier ni de base64 dans le contexte.
 - Lecture/exploration large → agent `lecteur` (modèle moins cher). Revue d'un livrable → `relecteur`.
