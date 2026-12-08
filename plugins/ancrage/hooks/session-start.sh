@@ -14,7 +14,7 @@ fi
 A=$(cat "$H/associe.txt" 2>/dev/null)
 R="${ANCRAGE_REPO:-$HOME/ancrage-claude}"; VU=$(cat "$H/.vu-head" 2>/dev/null); NOW=$(git -C "$R" rev-parse HEAD 2>/dev/null)
 if [ -n "$VU" ] && [ -n "$NOW" ] && [ "$VU" != "$NOW" ]; then
-  N=$(git -C "$R" log --format= --name-only "$VU..$NOW" --author="^(?!$(git -C "$R" config user.name))" --perl-regexp 2>/dev/null | grep -E '^plugins/ancrage/.*\.md$' | sort -u | head -5 | tr '\n' ' ')
+  N=$(git -C "$R" log --format= --name-only "$VU..$NOW" --author="^(?!$(case "$A" in mateo) echo Mat;; marius) echo Marius;; nathan) echo Nathan;; *) echo ZZZ;; esac))" --perl-regexp 2>/dev/null | grep -E '^plugins/ancrage/.*\.md$' | sort -u | head -5 | tr '\n' ' ')
   [ -n "$N" ] && echo "Nouveaux ajouts des associés : $N→ proposer en 1 ligne de les optimiser (/ancrage:optimise)."
 fi
 [ -n "$NOW" ] && echo "$NOW" > "$H/.vu-head"
