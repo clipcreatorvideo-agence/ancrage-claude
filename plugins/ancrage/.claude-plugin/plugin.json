@@ -11,10 +11,10 @@
     "./perso/nathan/skills"
   ],
   "agents": [
-    "./agents",
-    "./perso/mateo/agents",
-    "./perso/marius/agents",
-    "./perso/nathan/agents"
+    "./agents/chrome-worker.md",
+    "./agents/lead-triager.md",
+    "./agents/lecteur.md",
+    "./agents/relecteur.md"
   ],
   "commands": [
     "./commands",

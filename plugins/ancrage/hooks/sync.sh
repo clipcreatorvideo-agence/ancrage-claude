@@ -12,6 +12,8 @@ OLD=$(git rev-parse HEAD)
 # Jamais d'écrasement : tout changement local est d'abord commité ; un conflit part sur une branche à part.
 if [ -n "$(git status --porcelain)" ]; then MODE=push
 elif [ "$MODE" = push ]; then [ -n "$(find "$H/.dernier-pull" -mmin -10 2>/dev/null)" ] && exit 0; MODE=pull; fi
+python3 "$REPO/plugins/ancrage/scripts/maj_agents.py" 2>/dev/null
+[ -n "$(git status --porcelain)" ] && MODE=push
 if [ "$MODE" = push ]; then
   git add -A
   if git diff --cached --no-color | grep -qiE '^\+.*(gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9-]{20,}|password *[:=]|mot de passe *:|BEGIN [A-Z ]*PRIVATE KEY)'; then log "BLOQUÉ : secret détecté, rien poussé"; git reset -q; exit 0; fi
