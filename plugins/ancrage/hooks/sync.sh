@@ -17,6 +17,7 @@ python3 "$REPO/plugins/ancrage/scripts/maj_agents.py" 2>/dev/null
 if [ "$MODE" = push ]; then
   git add -A
   if git diff --cached --no-color | grep -qiE '^\+.*(gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9-]{20,}|password *[:=]|mot de passe *:|BEGIN [A-Z ]*PRIVATE KEY)'; then log "BLOQUÉ : secret détecté, rien poussé"; git reset -q; exit 0; fi
+  python3 "$REPO/plugins/ancrage/scripts/check_ajouts.py" --all "$REPO" >"$H/controle.txt" 2>&1 || { log "pas poussé : ajout non optimisé (voir controle.txt)"; git reset -q; exit 0; }
   git commit -qm "auto: $(id -un) $(date '+%F %H:%M')" || exit 0
 fi
 sauver_conflit(){ # garde le travail local sur une branche, remet main sur la version commune
