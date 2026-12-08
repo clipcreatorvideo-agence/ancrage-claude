@@ -5,7 +5,8 @@ Pour bien démarrer en 20 minutes. Fais les étapes dans l'ordre.
 ## 1. Installer le Claude commun (5 min)
 Ouvre Claude (onglet **Code**), colle le prompt d'installation que Matéo t'a envoyé. Ensuite, redémarre Claude et tape `/ancrage:point` : si tu as un point du jour, c'est bon.
 
-## 2. Brancher tes outils (5 min)
+## 2. Brancher tes outils (5 min) — obligatoire
+Le plus simple : tape `/ancrage:connecteurs`, Claude vérifie ce qui manque et te guide écran par écran. Sinon, à la main :
 Dans l'app Claude : **Réglages → Connecteurs**, active :
 | Connecteur | Pour quoi |
 |---|---|

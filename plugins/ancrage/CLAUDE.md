@@ -27,6 +27,9 @@
 - Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`, `grilling`, `writing-plans`, `executing-plans`, `dispatching-parallel-agents`, `writing-skills`, `find-skills`, `slides`, `banner-design`, `write`. Guide : `~/ancrage-claude/GUIDE-DEMARRAGE.md`.
 - Agents : `chrome-worker` (navigateur, retour JSON), `lead-triager` (mail brut → lead), `lecteur` (lecture large), `relecteur` (revue).
 
+## Connecteurs obligatoires
+- Google Drive, Gmail, Google Agenda, Claude in Chrome. Si un outil manque quand la tâche en a besoin (ou si l'associé ne sait pas faire) → lancer la procédure `/ancrage:connecteurs`, pas à pas, sans jargon.
+
 ## Drive Ancrage (fin de chaque tâche Ancrage)
 - Dès qu'une tâche Ancrage produit ou modifie un fichier (brouillon, devis, visuel, texte, plan, export, rendu), finir par :
   `Drive Ancrage : [1] déposer <fichier> dans Ancrage Studio/<dossier> [2] autre dossier [3] pas maintenant`
@@ -42,7 +45,7 @@
 - Décision importante → `grilling` pour la stress-tester avant d'agir.
 - Jamais « terminé » sans vérification (`verification-before-completion`). Deux échecs identiques → changer d'approche.
 - Longue session → `/ancrage:relais` avant `/compact`.
-- Commandes : `/ancrage:point` (point du jour), `/ancrage:plan`, `/ancrage:partager`, `/ancrage:relais`, `/ancrage:drive`.
+- Commandes : `/ancrage:point` (point du jour), `/ancrage:plan`, `/ancrage:partager`, `/ancrage:relais`, `/ancrage:drive`, `/ancrage:connecteurs`.
 - Besoin d'un savoir-faire qui manque → `find-skills`, ou en créer un pour les trois avec `/ancrage:partager`.
 
 ## Partage (automatique, 0 token)

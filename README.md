@@ -4,6 +4,9 @@ Plugin Claude Code partagé par Matéo, Marius et Nathan : mêmes règles, même
 
 **Nouveau ? Lis [GUIDE-DEMARRAGE.md](GUIDE-DEMARRAGE.md).**
 
+## Prérequis
+Connecteurs **Google Drive, Gmail, Google Agenda** et extension **Claude in Chrome** obligatoires. Perdu ? Tape `/ancrage:connecteurs` : Claude te guide pas à pas.
+
 ## Installation (3 étapes)
 
 1. **Accès GitHub** : accepte l'invitation au dépôt reçue par mail, puis dans un terminal :
