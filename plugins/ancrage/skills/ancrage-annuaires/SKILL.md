@@ -8,7 +8,7 @@ description: Mettre à jour les fiches Ancrage Studio sur Mariages.net, Google B
 État : `python3 ~/.claude/ancrage/scripts/ancrage_cli.py status` (bloc `annuaires`).
 
 ## Mariages.net
-- Demandes : `emp-AdminSolicitudes.php` ; détail : `emp-AdminSolicitudesShow.php?id_solicitud=ID`. Réponse : éditeur « Ecrire un message », bouton « Répondre » (texte via skill `ancrage-couples`, accord Matéo).
+- Demandes : `emp-AdminSolicitudes.php` ; détail : `emp-AdminSolicitudesShow.php?id_solicitud=ID`. Réponse : éditeur « Ecrire un message », bouton « Répondre » (texte via skill `ancrage-couples`, accord de l'associé).
 - Galerie : `emp-ModifGaleria.php`. Après tout upload ou modif : cliquer « Enregistrer » (sinon rien n'est gardé). Descriptions : inputs `ficherosDescription[n]`. Suppression : `.app-gallery-delete-item`, poser `window.confirm=()=>true` et `window.alert=()=>{}` avant de cliquer.
 - Description de fiche : TinyMCE `tinymce.get('Descripcion')` ; le texte contient des `&nbsp;` → regex `(\s|&nbsp;)+`. Puis « Enregistrer ».
 - Fourchette de prix : la garder telle quelle (décision collective).

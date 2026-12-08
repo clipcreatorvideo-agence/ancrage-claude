@@ -25,6 +25,16 @@ Plugin Claude Code partagé par Matéo, Marius et Nathan : mêmes règles, même
 | Action navigateur | agent `chrome-worker`, contexte isolé |
 | Idée, identité visuelle, recherche | `brainstorming`, `brand`, `research` |
 
+## Commandes
+| Commande | Effet |
+|---|---|
+| `/ancrage:point` | Point du jour en 5 lignes + meilleure action |
+| `/ancrage:plan <objectif>` | Plan court vérifiable, agents en parallèle, relecture finale |
+| `/ancrage:partager <changement>` | Modifie le Claude commun des trois (avec validation) |
+| `/ancrage:relais` | Sauvegarde la session (avant `/compact` ou pour passer la main) |
+
+Économie de tokens : règles de méthode injectées à chaque session, lecture large déléguée à `lecteur` (modèle moins cher), skills chargés seulement quand ils servent.
+
 ## Synchronisation automatique (0 token)
 - **Début de session** : le dépôt est cloné/mis à jour dans `~/ancrage-claude`, et le plugin se met à jour.
 - **Après chaque réponse de Claude** : si quelque chose a changé dans `~/ancrage-claude`, c'est commit + push tout seul ; sinon, vérification des nouveautés toutes les 10 min.

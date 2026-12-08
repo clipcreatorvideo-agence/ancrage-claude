@@ -24,8 +24,19 @@
 ## Outils
 - État local (par machine, jamais dans Git) : `python3 ~/.claude/ancrage/scripts/ancrage_cli.py status | next-actions | can-post-fb "<groupe>" | mark-fb-post | add-couple | check-blacklist "<cible>"`
 - Contrôle : `python3 ~/.claude/ancrage/scripts/lint_draft.py --type couple|outreach …` → exit 2 = corriger. Brouillons dans `~/.claude/ancrage/brouillons/` (lint automatique).
-- Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`.
+- Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`, `grilling`, `writing-plans`, `executing-plans`, `dispatching-parallel-agents`, `writing-skills`, `find-skills`, `slides`.
 - Agents : `chrome-worker` (navigateur, retour JSON), `lead-triager` (mail brut → lead), `lecteur` (lecture large), `relecteur` (revue).
+
+## Méthode (puissance + économie)
+- Réponse dès la 1re ligne. Zéro préambule, zéro récap, zéro option non demandée.
+- Lire peu : `rg` avant lecture, lecture ciblée (offset/limit), jamais de gros fichier ni de base64 dans le contexte.
+- Lecture/exploration large → agent `lecteur` (modèle moins cher). Revue d'un livrable → `relecteur`.
+- Tâche de plus de 3 étapes → `/ancrage:plan` ; tâches indépendantes → agents en parallèle (`dispatching-parallel-agents`).
+- Décision importante → `grilling` pour la stress-tester avant d'agir.
+- Jamais « terminé » sans vérification (`verification-before-completion`). Deux échecs identiques → changer d'approche.
+- Longue session → `/ancrage:relais` avant `/compact`.
+- Commandes : `/ancrage:point` (point du jour), `/ancrage:plan`, `/ancrage:partager`, `/ancrage:relais`.
+- Besoin d'un savoir-faire qui manque → `find-skills`, ou en créer un pour les trois avec `/ancrage:partager`.
 
 ## Partage (automatique, 0 token)
 - Le dépôt commun est cloné dans `~/ancrage-claude`. Pour changer une règle, un skill ou un agent POUR LES TROIS : modifier les fichiers dans `~/ancrage-claude/plugins/ancrage/` (jamais dans `~/.claude/plugins/cache`). Le hook pousse tout seul après la réponse ; les deux autres reçoivent la modif à leur session suivante.
