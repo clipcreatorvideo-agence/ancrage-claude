@@ -2,6 +2,8 @@
 
 Plugin Claude Code partagé par Matéo, Marius et Nathan : mêmes règles, mêmes skills, mêmes agents. Quand l'un pousse une modif, les Claude des deux autres la récupèrent tout seuls (au plus tard le lendemain).
 
+**Nouveau ? Lis [GUIDE-DEMARRAGE.md](GUIDE-DEMARRAGE.md).**
+
 ## Installation (3 étapes)
 
 1. **Accès GitHub** : accepte l'invitation au dépôt reçue par mail, puis dans un terminal :

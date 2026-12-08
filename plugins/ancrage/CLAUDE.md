@@ -24,7 +24,7 @@
 ## Outils
 - État local (par machine, jamais dans Git) : `python3 ~/.claude/ancrage/scripts/ancrage_cli.py status | next-actions | can-post-fb "<groupe>" | mark-fb-post | add-couple | check-blacklist "<cible>"`
 - Contrôle : `python3 ~/.claude/ancrage/scripts/lint_draft.py --type couple|outreach …` → exit 2 = corriger. Brouillons dans `~/.claude/ancrage/brouillons/` (lint automatique).
-- Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`, `grilling`, `writing-plans`, `executing-plans`, `dispatching-parallel-agents`, `writing-skills`, `find-skills`, `slides`.
+- Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`, `grilling`, `writing-plans`, `executing-plans`, `dispatching-parallel-agents`, `writing-skills`, `find-skills`, `slides`, `banner-design`, `write`. Guide : `~/ancrage-claude/GUIDE-DEMARRAGE.md`.
 - Agents : `chrome-worker` (navigateur, retour JSON), `lead-triager` (mail brut → lead), `lecteur` (lecture large), `relecteur` (revue).
 
 ## Méthode (puissance + économie)
