@@ -1,6 +1,6 @@
 ---
 name: find-skills
-description: "Help discover and install agent skills when the user asks how to do X, or whether a skill exists for X."
+description: "Trouver ou installer un skill quand un savoir-faire manque."
 ---
 
 # Find Skills

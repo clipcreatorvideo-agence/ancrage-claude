@@ -1,6 +1,6 @@
 ---
 name: executing-plans
-description: Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available
+description: "Exécuter un plan écrit étape par étape, avec vérification à chaque étape."
 ---
 
 # Executing Plans

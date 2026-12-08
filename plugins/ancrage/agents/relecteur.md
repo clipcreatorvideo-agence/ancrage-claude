@@ -1,6 +1,6 @@
 ---
 name: relecteur
-description: Fresh-eyes review of a finished deliverable (code, doc, page) against what was asked. Use once the work is done, and reuse the same reviewer for a second pass.
+description: "Relecture à froid d'un livrable fini par rapport à la demande ; réutiliser le même relecteur pour une 2e passe."
 model: opus
 tools: Read, Grep, Glob, Bash
 ---

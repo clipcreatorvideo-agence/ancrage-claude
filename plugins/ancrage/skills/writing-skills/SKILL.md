@@ -1,6 +1,6 @@
 ---
 name: writing-skills
-description: Use when creating new skills, editing existing skills, or verifying skills work before deployment
+description: "Créer ou modifier un skill (pour le Claude commun : via /ancrage:partager)."
 ---
 
 # Writing Skills

@@ -1,6 +1,6 @@
 ---
 name: chrome-worker
-description: Exécute une action navigateur Ancrage Studio (Facebook, Instagram, Mariages.net, GBP, Leboncoin) dans un contexte isolé et ne renvoie qu'un compte-rendu JSON de 5 lignes max. À utiliser pour toute manipulation Chrome afin de ne pas polluer la session principale avec du DOM.
+description: "Action navigateur Ancrage (Facebook, Instagram, Mariages.net, Google Business, Leboncoin) en contexte isolé ; renvoie un JSON de 5 lignes."
 tools: Bash, Read, Write, Edit, ToolSearch, mcp__claude-in-chrome__tabs_context_mcp, mcp__claude-in-chrome__tabs_create_mcp, mcp__claude-in-chrome__tabs_close_mcp, mcp__claude-in-chrome__navigate, mcp__claude-in-chrome__computer, mcp__claude-in-chrome__find, mcp__claude-in-chrome__read_page, mcp__claude-in-chrome__get_page_text, mcp__claude-in-chrome__javascript_tool, mcp__claude-in-chrome__browser_batch, mcp__claude-in-chrome__file_upload, mcp__claude-in-chrome__form_input
 ---
 

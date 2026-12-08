@@ -1,6 +1,6 @@
 ---
 name: lecteur
-description: Read-only search and inventory on a cheaper model. Use for finding files, reading code or docs, listing what exists, before any edit.
+description: "Recherche et lecture larges en lecture seule, sur un modèle moins cher. Ne modifie rien."
 model: sonnet
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 ---

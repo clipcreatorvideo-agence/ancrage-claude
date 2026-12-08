@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: "Before claiming a task is done, fixed or passing, run the checks and show the evidence."
+description: "Avant de dire « fini » ou « corrigé », lancer les vérifications et montrer la preuve."
 ---
 
 # Verification Before Completion

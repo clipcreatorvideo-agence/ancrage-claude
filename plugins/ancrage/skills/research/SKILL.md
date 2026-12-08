@@ -1,6 +1,6 @@
 ---
 name: research
-description: "Research a question from primary sources and save the findings as a Markdown file in the repo."
+description: "Recherche sur sources primaires, résultat sauvé en Markdown."
 ---
 
 Spin up a **background agent** to do the research, so you keep working while it reads. Start it with a fresh context window.

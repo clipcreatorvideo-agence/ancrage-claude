@@ -1,6 +1,6 @@
 ---
 name: session-handoff
-description: Compresse l'état complet de la session en un fichier HANDOFF.md ultra-dense avant un /compact ou un changement de session pour économiser jusqu'à 85% de tokens.
+description: "Résumer l'état de la session dans HANDOFF.md avant /compact ou passage de main."
 ---
 # Protocole de Relais de Session (Session Handoff)
 Lorsque l'utilisateur demande un relais, un résumé de fin de session ou avant une compaction de contexte, génère ou mets à jour `.claude/HANDOFF.md` avec exactement ces 5 sections ultra-concises (puces courtes, chemins exacts, zéro blabla) :

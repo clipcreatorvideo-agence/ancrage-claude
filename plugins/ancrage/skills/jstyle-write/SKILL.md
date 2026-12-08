@@ -1,6 +1,6 @@
 ---
 name: write
-description: "House prose style for text a reader outside this chat will read: README, docs, docstrings, release notes, emails, pitches."
+description: "Style de rédaction pour un texte lu hors du chat : site, mail, présentation, doc."
 license: MIT
 ---
 

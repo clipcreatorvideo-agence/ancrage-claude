@@ -1,6 +1,6 @@
 ---
 name: ancrage-fb
-description: Publier l'annonce Ancrage Studio dans un groupe Facebook mariage, rejoindre un groupe ou y repérer des couples. Contrôle du jour autorisé, règlement, variante de texte, upload photo unique.
+description: "Poster l'annonce Ancrage dans un groupe Facebook mariage, rejoindre un groupe, repérer des couples (jour autorisé, règlement, upload unique)."
 ---
 
 # Groupes Facebook — Ancrage Studio (profil perso de l'associé qui poste)

@@ -1,6 +1,6 @@
 ---
 name: ancrage-couples
-description: Rédiger ou relire une réponse à un couple pour Ancrage Studio (Mariages.net, Leboncoin, mail, message privé). Modèle validé, ton sobre, contrôle lint_draft obligatoire.
+description: "Rédiger ou relire une réponse à un couple (Mariages.net, Leboncoin, mail, MP) : modèle validé, ton sobre, lint obligatoire."
 ---
 
 # Réponse à un couple — Ancrage Studio

@@ -1,6 +1,6 @@
 ---
 name: slides
-description: Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
+description: "Créer une présentation HTML (offre, rendez-vous couple, bilan)."
 argument-hint: "[topic] [slide-count]"
 metadata:
   author: claudekit

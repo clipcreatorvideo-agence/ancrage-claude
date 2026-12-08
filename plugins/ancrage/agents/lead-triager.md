@@ -1,6 +1,6 @@
 ---
 name: lead-triager
-description: Extrait d'un e-mail ou message brut les infos d'un lead mariage (nom, date, ville/département, canal, prestation). Réponse JSON en moins de 500 tokens.
+description: "Extrait d'un mail ou message brut la fiche d'un lead mariage (date, lieu, canal, prestation) en JSON court."
 model: haiku
 tools: Read
 ---

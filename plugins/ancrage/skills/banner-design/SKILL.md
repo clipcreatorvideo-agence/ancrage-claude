@@ -1,6 +1,6 @@
 ---
 name: banner-design
-description: "Design banners for social media, ads, website heroes and print, with several art directions and platform sizes."
+description: "Créer bannières et visuels réseaux sociaux, pub, site, print."
 argument-hint: "[platform] [style] [dimensions]"
 license: MIT
 metadata:

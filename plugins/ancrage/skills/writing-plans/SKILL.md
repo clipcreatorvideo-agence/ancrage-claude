@@ -1,6 +1,6 @@
 ---
 name: writing-plans
-description: Use when you have a spec or requirements for a multi-step task, before touching code
+description: "Écrire un plan détaillé avant une tâche à plusieurs étapes."
 ---
 
 # Writing Plans

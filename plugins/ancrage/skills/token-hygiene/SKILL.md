@@ -1,6 +1,6 @@
 ---
 name: token-hygiene
-description: Règles strictes d'économie de tokens appliquées automatiquement à toute exploration de code, lecture de fichiers, recherche ou exécution de commandes.
+description: "Règles d'économie de tokens pour lire, chercher et lancer des commandes."
 ---
 # Protocole d'Économie de Tokens
 1. **Zéro lecture aveugle** : Ne lis JAMAIS un fichier entier de plus de 150 lignes sans avoir d'abord localisé les lignes exactes avec `rg` (ripgrep) ou `git grep`. Utilise ensuite `Read` avec `offset` et `limit`.

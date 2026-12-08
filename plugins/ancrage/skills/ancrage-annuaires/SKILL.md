@@ -1,6 +1,6 @@
 ---
 name: ancrage-annuaires
-description: Mettre à jour les fiches Ancrage Studio sur Mariages.net, Google Business Profile, Leboncoin et PagesJaunes, ou lire les demandes Mariages.net.
+description: "Mettre à jour les fiches Mariages.net, Google Business Profile, Leboncoin, PagesJaunes, ou lire les demandes Mariages.net."
 ---
 
 # Annuaires — Ancrage Studio
