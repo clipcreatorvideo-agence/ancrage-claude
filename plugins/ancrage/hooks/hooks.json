@@ -45,6 +45,17 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/rappels.py\"",
+            "timeout": 5
+          }
+        ]
+      }
     ]
   }
 }

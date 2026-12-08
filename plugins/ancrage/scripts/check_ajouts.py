@@ -20,6 +20,7 @@ def controle(f, racine):
     n = len(t.encode()); parts = rel.split("/")
     if rel == "plugins/ancrage/CLAUDE.md" and n > COMMUN_MAX: err.append(f"{rel} : {n} o > 3 Ko (chargé à chaque session) ; déplacer le détail dans une commande")
     if "perso" in parts and f.name == "CLAUDE.md" and n > PERSO_CLAUDE_MAX: err.append(f"{rel} : {n} o > 1 Ko (chargé à chaque session) ; resserrer")
+    if f.name == "erreurs-prompt.md" and n > 2048: err.append(f"{rel} : {n} o > 2 Ko ; fusionner les doublons, garder les plus fréquentes")
     kind = next((k for k in ("skills", "agents", "commands") if k in parts), None)
     if not kind or (kind == "skills" and f.name != "SKILL.md"): return err
     m = re.search(r"^description:\s*(.+)$", t, re.M)

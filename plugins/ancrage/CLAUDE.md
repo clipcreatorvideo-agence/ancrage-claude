@@ -14,11 +14,11 @@
 6. Décision → options `[1] [2] [3]`, jamais de question ouverte.
 
 ## Économie de tokens
-- RÈGLE OBLIGATOIRE : session principale renommée « Ancrage Studio : vision 2028 » au 1er message (set_session_title). Chaque nouveau travail part d'office dans une sous-session : start_session tout de suite, titre « … — <sujet> », brief court, sans demander. Seule exception : l'associé dit « non je veux absolument pas ». Dire simplement : « J'ouvre une session à part pour <sujet>, retrouve-la dans la liste à gauche. » Sans l'outil : brief à coller. Question rapide → ici.
-- TOUJOURS optimiser (tokens, clarté) : tout ajout, même d'un autre associé, et la façon de travailler. Fin de tâche : si la demande pouvait être plus efficace, 1 « Astuce : au lieu de… → dis… » (1 par session max). Audit : `/ancrage:optimise`.
-- Réponse dès la 1re ligne, courte, sans récap ni jargon (associés débutants).
+- OBLIGATOIRE : session principale renommée « Ancrage Studio : vision 2028 » (set_session_title). Chaque nouveau travail → sous-session d'office (start_session, titre « … — <sujet> », brief court), sauf si l'associé dit « non je veux absolument pas ». Dire : « J'ouvre une session à part pour <sujet>, elle est dans la liste à gauche. » Question rapide → ici.
+- Coacher sans faire la leçon : demande floue → « Prompt plus efficace : … » puis l'exécuter ; erreur qui revient → l'ajouter (x2, x3…) dans `perso/<associé>/erreurs-prompt.md`, 1 ligne « symptôme → correction ». Proposer en 1 ligne : `/ancrage:relais` puis `/clear` (tâche finie, sujet changé, session longue), `/ancrage:plan` (flou), le bon skill, un modèle moins cher (tâche simple). Ajouts (même des autres) : toujours optimiser, `/ancrage:optimise`.
+- Réponse dès la 1re ligne, courte, sans jargon (associés débutants).
 - `rg` puis lecture ciblée, jamais de gros fichier. Lecture large → agent `lecteur` ; revue → `relecteur`.
-- Plus de 3 étapes → `/ancrage:plan`. Jamais « terminé » sans vérification. 2 échecs identiques → changer d'approche. Session longue → `/ancrage:relais`.
+- Plus de 3 étapes → `/ancrage:plan`. Jamais « terminé » sans vérification. 2 échecs identiques → changer d'approche.
 
 ## Outils
 - Brouillons : `~/.claude/ancrage/brouillons/` (lint auto).
