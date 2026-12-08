@@ -24,7 +24,8 @@ sauver_conflit(){ # garde le travail local sur une branche, remet main sur la ve
 touch "$H/.dernier-pull"
 for i in 1 2 3; do
   git fetch -q origin 2>>"$LOG" || { log "réseau indisponible"; exit 0; }
-  git rebase -q origin/main >/dev/null 2>>"$LOG" || { sauver_conflit; break; }
+  # fusion toujours : .md/.txt = union des deux versions ; ailleurs, même ligne = version locale gagne ; dernier recours = branche conflit/*
+  git rebase -q -X theirs origin/main >/dev/null 2>>"$LOG" || { sauver_conflit; break; }
   [ "$MODE" = pull ] && break
   [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] && break
   git push -q origin HEAD:main 2>>"$LOG" && { log "poussé $(git rev-parse --short HEAD)"; break; }

@@ -1,13 +1,50 @@
 {
   "hooks": {
     "SessionStart": [
-      {"hooks": [{"type": "command", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"", "timeout": 15}]}
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
     ],
     "PostToolUse": [
-      {"matcher": "Write|Edit", "hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/lint_draft.py\"", "timeout": 10, "statusMessage": "Contrôle brouillon Ancrage"}]}
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/lint_draft.py\"",
+            "timeout": 10,
+            "statusMessage": "Contrôle brouillon Ancrage"
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/check_ajouts.py\"",
+            "timeout": 10,
+            "statusMessage": "Contrôle ajout Claude commun"
+          }
+        ]
+      }
     ],
     "Stop": [
-      {"hooks": [{"type": "command", "command": "( bash \"${CLAUDE_PLUGIN_ROOT}/hooks/sync.sh\" push & ) >/dev/null 2>&1", "timeout": 5}]}
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "( bash \"${CLAUDE_PLUGIN_ROOT}/hooks/sync.sh\" push & ) >/dev/null 2>&1",
+            "timeout": 5
+          }
+        ]
+      }
     ]
   }
 }

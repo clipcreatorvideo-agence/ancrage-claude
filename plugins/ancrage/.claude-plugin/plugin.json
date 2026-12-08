@@ -1,5 +1,25 @@
 {
   "name": "ancrage",
   "description": "Ancrage Studio : règles communes, skills prospection mariage, agents et linter de brouillons pour les trois associés.",
-  "author": {"name": "Ancrage Studio"}
+  "author": {
+    "name": "Ancrage Studio"
+  },
+  "skills": [
+    "./skills",
+    "./perso/mateo/skills",
+    "./perso/marius/skills",
+    "./perso/nathan/skills"
+  ],
+  "agents": [
+    "./agents",
+    "./perso/mateo/agents",
+    "./perso/marius/agents",
+    "./perso/nathan/agents"
+  ],
+  "commands": [
+    "./commands",
+    "./perso/mateo/commands",
+    "./perso/marius/commands",
+    "./perso/nathan/commands"
+  ]
 }

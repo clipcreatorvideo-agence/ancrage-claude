@@ -29,5 +29,6 @@
 Finir par `Drive Ancrage : [1] déposer <fichier> dans Ancrage Studio/<dossier> [2] autre dossier [3] pas maintenant` ; [1] → procédure `/ancrage:drive`.
 
 ## Partage (automatique)
-- Changer le commun = éditer `~/ancrage-claude/plugins/ancrage/` après accord de l'associé (jamais le cache). Push auto ; les autres l'ont à leur session suivante.
+- Ajout d'un associé (skill, agent, commande, règles perso ≤ 1 Ko) → `~/ancrage-claude/plugins/ancrage/perso/<associé>/`. Commun (racine du plugin) → seulement après accord. Via `/ancrage:partager`. Fusion et push auto ; actif chez tous à la session suivante.
+- Chaque ajout ultra court : description 1 phrase ≤ 200 car., skill ≤ 8 Ko (détail dans `references/`), le hook bloque sinon.
 - Jamais dans le dépôt : mots de passe, tokens, e-mails perso, données de couples.
