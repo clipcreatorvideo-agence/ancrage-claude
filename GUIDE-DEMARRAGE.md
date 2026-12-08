@@ -17,6 +17,12 @@ Dans l'app Claude : **Réglages → Connecteurs**, active :
 
 Claude ne t'envoie rien et n'achète rien sans ton accord. Tu tapes toi-même tes mots de passe et tes codes.
 
+## 2 bis. Les sous-sessions (important)
+- Une **session**, c'est une conversation avec Claude. Plus elle est longue, plus chaque message coûte cher.
+- Donc : **chaque nouveau travail part tout seul dans une nouvelle session** (une « sous-session »). Claude l'ouvre pour toi et te dit où la trouver : dans la liste à gauche de l'app.
+- Tu cliques dessus pour suivre ou parler au travail en cours ; ta session principale « Ancrage Studio : vision 2028 » reste propre.
+- Tu veux vraiment rester dans la même session ? Dis : « non je veux absolument pas ».
+
 ## 3. Ce que tu peux lui demander dès maintenant
 - « Réponds à cette demande Mariages.net » (colle le message) → réponse au modèle validé, contrôlée.
 - « Analyse ce mail, c'est un lead ? » → fiche couple : date, lieu, prestation.
