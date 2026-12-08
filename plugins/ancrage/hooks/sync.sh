@@ -17,7 +17,7 @@ if [ "$MODE" = push ]; then
   if git diff --cached --no-color | grep -qiE '^\+.*(gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9-]{20,}|password *[:=]|mot de passe *:|BEGIN [A-Z ]*PRIVATE KEY)'; then log "BLOQUÉ : secret détecté, rien poussé"; git reset -q; exit 0; fi
   git commit -qm "auto: $(id -un) $(date '+%F %H:%M')" || exit 0
 fi
-touch "$H/.dernier-pull"; git pull -q --rebase --autostash 2>>"$LOG" || { git rebase --abort 2>/dev/null; log "conflit, pull annulé"; exit 0; }
+touch "$H/.dernier-pull"; git pull -q --rebase --autostash 2>>"$LOG" || { git rebase --abort 2>/dev/null; log "pull échoué (réseau ou conflit), réessai plus tard"; exit 0; }
 [ "$MODE" = push ] && { git push -q 2>>"$LOG" && log "poussé $(git rev-parse --short HEAD)" || log "push échoué"; }
 [ "$(git rev-parse HEAD)" != "$OLD" ] && refresh_plugin && log "plugin à jour $(git rev-parse --short HEAD)"
 exit 0
