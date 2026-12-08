@@ -3,7 +3,7 @@
 Hook PostToolUse (stdin JSON) : contrôle le fichier écrit ; exit 2 = Claude doit corriger.  --all : contrôle tout le dépôt (CI)."""
 import json, os, re, sys, pathlib
 REPO = pathlib.Path(os.path.expanduser(os.environ.get("ANCRAGE_REPO", "~/ancrage-claude"))).resolve()
-ANCIENS = {"writing-skills", "brainstorming", "jstyle-write"}  # gros skills existants tolérés, ne pas en ajouter
+ANCIENS = set()  # aucune exception
 DESC_MAX, SKILL_MAX, MD_MAX, PERSO_CLAUDE_MAX, COMMUN_MAX, FICHIER_MAX = 200, 8000, 3000, 1024, 3072, 300_000
 SECRET = re.compile(r"(gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9-]{20,}|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY|password\s*[:=]\s*\S{6,})", re.I)
 
