@@ -33,6 +33,7 @@ Plugin Claude Code partagé par Matéo, Marius et Nathan : mêmes règles, même
 | `/ancrage:point` | Point du jour en 5 lignes + meilleure action |
 | `/ancrage:plan <objectif>` | Plan court vérifiable, agents en parallèle, relecture finale |
 | `/ancrage:partager <changement>` | Modifie le Claude commun des trois (avec validation) |
+| `/ancrage:drive` | Dépose les fichiers de la tâche sur le Drive Ancrage |
 | `/ancrage:relais` | Sauvegarde la session (avant `/compact` ou pour passer la main) |
 
 Économie de tokens : règles de méthode injectées à chaque session, lecture large déléguée à `lecteur` (modèle moins cher), skills chargés seulement quand ils servent.

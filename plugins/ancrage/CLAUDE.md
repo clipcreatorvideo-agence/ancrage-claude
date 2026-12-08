@@ -27,6 +27,13 @@
 - Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`, `grilling`, `writing-plans`, `executing-plans`, `dispatching-parallel-agents`, `writing-skills`, `find-skills`, `slides`, `banner-design`, `write`. Guide : `~/ancrage-claude/GUIDE-DEMARRAGE.md`.
 - Agents : `chrome-worker` (navigateur, retour JSON), `lead-triager` (mail brut → lead), `lecteur` (lecture large), `relecteur` (revue).
 
+## Drive Ancrage (fin de chaque tâche Ancrage)
+- Dès qu'une tâche Ancrage produit ou modifie un fichier (brouillon, devis, visuel, texte, plan, export, rendu), finir par :
+  `Drive Ancrage : [1] déposer <fichier> dans Ancrage Studio/<dossier> [2] autre dossier [3] pas maintenant`
+- Dossier racine « Ancrage Studio » (id 1utgK-Hj-ahCmsWnsGr5igXY20gJlS8vn) : `Clients/<client>` (projets, rendus), `Admin` (devis, compta, PV), `Archives`. Dossier client absent → le créer dans `Clients`.
+- Dépôt via le connecteur Google Drive (`create_file` dans le dossier), jamais de suppression ni de déplacement sans accord. Connecteur absent → donner le chemin exact à l'associé.
+- Gros rushs vidéo (> 1 Go) : ne pas uploader par Claude, indiquer le dossier cible.
+
 ## Méthode (puissance + économie)
 - Réponse dès la 1re ligne. Zéro préambule, zéro récap, zéro option non demandée.
 - Lire peu : `rg` avant lecture, lecture ciblée (offset/limit), jamais de gros fichier ni de base64 dans le contexte.
@@ -35,7 +42,7 @@
 - Décision importante → `grilling` pour la stress-tester avant d'agir.
 - Jamais « terminé » sans vérification (`verification-before-completion`). Deux échecs identiques → changer d'approche.
 - Longue session → `/ancrage:relais` avant `/compact`.
-- Commandes : `/ancrage:point` (point du jour), `/ancrage:plan`, `/ancrage:partager`, `/ancrage:relais`.
+- Commandes : `/ancrage:point` (point du jour), `/ancrage:plan`, `/ancrage:partager`, `/ancrage:relais`, `/ancrage:drive`.
 - Besoin d'un savoir-faire qui manque → `find-skills`, ou en créer un pour les trois avec `/ancrage:partager`.
 
 ## Partage (automatique, 0 token)
