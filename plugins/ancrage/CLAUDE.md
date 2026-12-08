@@ -27,6 +27,7 @@
 - Skills : `ancrage-couples`, `ancrage-fb`, `ancrage-annuaires`, `brand`, `brainstorming`, `research`, `verification-before-completion`, `token-hygiene`, `session-handoff`.
 - Agents : `chrome-worker` (navigateur, retour JSON), `lead-triager` (mail brut → lead), `lecteur` (lecture large), `relecteur` (revue).
 
-## Partage
-- Ce plugin vit dans le dépôt GitHub privé `ancrage-claude`. Une règle ou un skill à changer pour tous → modifier le dépôt, commit, push. Les autres le reçoivent sous 24 h.
-- Jamais dans le dépôt : mots de passe, tokens, e-mails perso, données de couples.
+## Partage (automatique, 0 token)
+- Le dépôt commun est cloné dans `~/ancrage-claude`. Pour changer une règle, un skill ou un agent POUR LES TROIS : modifier les fichiers dans `~/ancrage-claude/plugins/ancrage/` (jamais dans `~/.claude/plugins/cache`). Le hook pousse tout seul après la réponse ; les deux autres reçoivent la modif à leur session suivante.
+- Avant de modifier le commun, demander l'accord de l'associé : ça part chez tout le monde.
+- Jamais dans le dépôt : mots de passe, tokens, e-mails perso, données de couples (le hook bloque les secrets évidents). Journal : `~/.claude/ancrage/sync.log`.

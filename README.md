@@ -25,12 +25,11 @@ Plugin Claude Code partagé par Matéo, Marius et Nathan : mêmes règles, même
 | Action navigateur | agent `chrome-worker`, contexte isolé |
 | Idée, identité visuelle, recherche | `brainstorming`, `brand`, `research` |
 
-## Mettre à jour pour tout le monde
-Modifie un fichier dans `plugins/ancrage/`, puis :
-```bash
-git add -A && git commit -m "ce qui change" && git push
-```
-Les autres reçoivent la mise à jour à leur prochaine session (vérif 1x/jour). Pour forcer : `/plugin marketplace update ancrage-studio`.
+## Synchronisation automatique (0 token)
+- **Début de session** : le dépôt est cloné/mis à jour dans `~/ancrage-claude`, et le plugin se met à jour.
+- **Après chaque réponse de Claude** : si quelque chose a changé dans `~/ancrage-claude`, c'est commit + push tout seul ; sinon, vérification des nouveautés toutes les 10 min.
+- Pour changer une règle ou un skill pour les trois : dis à ton Claude « modifie le Claude commun : … ». Il édite `~/ancrage-claude/plugins/ancrage/`, le reste est automatique. Les deux autres l'ont à leur session suivante.
+- Sécurité : un push contenant un token ou un mot de passe est bloqué. Journal : `~/.claude/ancrage/sync.log`.
 
 ## Ce qui reste sur chaque machine (jamais dans Git)
 `~/.claude/ancrage/` : `state.json` (couples, groupes FB de chacun), brouillons. Le plugin le crée au premier lancement.

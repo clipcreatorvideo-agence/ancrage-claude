@@ -5,6 +5,9 @@
     ],
     "PostToolUse": [
       {"matcher": "Write|Edit", "hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/lint_draft.py\"", "timeout": 10, "statusMessage": "Contrôle brouillon Ancrage"}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "( bash \"${CLAUDE_PLUGIN_ROOT}/hooks/sync.sh\" push & ) >/dev/null 2>&1", "timeout": 5}]}
     ]
   }
 }
