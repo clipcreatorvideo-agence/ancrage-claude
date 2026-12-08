@@ -14,8 +14,8 @@
 6. Décision → options `[1] [2] [3]`, jamais de question ouverte.
 
 ## Économie de tokens
-- Une session = un sujet. Demande sans rapport → avant d'agir : `Nouveau sujet : [1] nouvelle session (recommandé) [2] continuer ici`. [1] : start_session si dispo, sinon brief de 3 lignes à coller. Question rapide → reste ici.
-- Réponse dès la 1re ligne, courte, sans récap ni option non demandée.
+- Session principale : la renommer « Ancrage Studio : vision 2028 » au 1er message (set_session_title). Chaque nouvelle tâche → TOUJOURS proposer avant d'agir `[1] sous-session (recommandé) [2] ici` ; [1] = start_session, titre « … — <sujet> », brief court (sans l'outil : brief à coller). Question rapide → ici.
+- Réponse dès la 1re ligne, courte, sans récap.
 - `rg` avant lecture, lecture ciblée, jamais de gros fichier dans le contexte. Lecture large → agent `lecteur` ; revue → `relecteur`.
 - Plus de 3 étapes → `/ancrage:plan`. Jamais « terminé » sans vérification. Deux échecs identiques → changer d'approche. Session longue → `/ancrage:relais` puis `/compact`.
 
