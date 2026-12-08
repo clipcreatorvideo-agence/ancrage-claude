@@ -1,0 +1,9 @@
+name: Contrôle plugin
+on: [push, pull_request]
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/check.py
+      - run: bash -n plugins/ancrage/hooks/*.sh && python3 -m py_compile plugins/ancrage/scripts/*.py

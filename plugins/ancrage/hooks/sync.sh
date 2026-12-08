@@ -18,6 +18,8 @@ if [ "$MODE" = push ]; then
   git commit -qm "auto: $(id -un) $(date '+%F %H:%M')" || exit 0
 fi
 touch "$H/.dernier-pull"; git pull -q --rebase --autostash 2>>"$LOG" || { git rebase --abort 2>/dev/null; log "pull échoué (réseau ou conflit), réessai plus tard"; exit 0; }
-[ "$MODE" = push ] && { git push -q 2>>"$LOG" && log "poussé $(git rev-parse --short HEAD)" || log "push échoué"; }
+if [ "$MODE" = push ]; then
+  for i in 1 2 3; do git push -q 2>>"$LOG" && { log "poussé $(git rev-parse --short HEAD)"; break; }; sleep $((i*3)); git pull -q --rebase --autostash 2>>"$LOG" || { git rebase --abort 2>/dev/null; log "conflit : modif gardée en local, à régler"; break; }; done
+fi
 [ "$(git rev-parse HEAD)" != "$OLD" ] && refresh_plugin && log "plugin à jour $(git rev-parse --short HEAD)"
 exit 0
