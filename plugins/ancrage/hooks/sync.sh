@@ -9,17 +9,26 @@ refresh_plugin(){ CL=$(claude_bin); [ -n "$CL" ] && "$CL" plugin marketplace upd
 cd "$REPO" || exit 0
 L="$H/.sync.lock"; mkdir "$L" 2>/dev/null || { [ -n "$(find "$L" -mmin +5)" ] && rmdir "$L" && mkdir "$L"; } || exit 0; trap 'rmdir "$L"' EXIT
 OLD=$(git rev-parse HEAD)
-if [ "$MODE" = push ] && [ -z "$(git status --porcelain)" ]; then
-  [ -n "$(find "$H/.dernier-pull" -mmin -10 2>/dev/null)" ] && exit 0; MODE=pull
-fi
+# Jamais d'écrasement : tout changement local est d'abord commité ; un conflit part sur une branche à part.
+if [ -n "$(git status --porcelain)" ]; then MODE=push
+elif [ "$MODE" = push ]; then [ -n "$(find "$H/.dernier-pull" -mmin -10 2>/dev/null)" ] && exit 0; MODE=pull; fi
 if [ "$MODE" = push ]; then
   git add -A
   if git diff --cached --no-color | grep -qiE '^\+.*(gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9-]{20,}|password *[:=]|mot de passe *:|BEGIN [A-Z ]*PRIVATE KEY)'; then log "BLOQUÉ : secret détecté, rien poussé"; git reset -q; exit 0; fi
   git commit -qm "auto: $(id -un) $(date '+%F %H:%M')" || exit 0
 fi
-touch "$H/.dernier-pull"; git pull -q --rebase --autostash 2>>"$LOG" || { git rebase --abort 2>/dev/null; log "pull échoué (réseau ou conflit), réessai plus tard"; exit 0; }
-if [ "$MODE" = push ]; then
-  for i in 1 2 3; do git push -q 2>>"$LOG" && { log "poussé $(git rev-parse --short HEAD)"; break; }; sleep $((i*3)); git pull -q --rebase --autostash 2>>"$LOG" || { git rebase --abort 2>/dev/null; log "conflit : modif gardée en local, à régler"; break; }; done
-fi
+sauver_conflit(){ # garde le travail local sur une branche, remet main sur la version commune
+  git rebase --abort 2>/dev/null; BR="conflit/$(id -un)-$(date +%Y%m%d-%H%M%S)"
+  git push -q origin "HEAD:refs/heads/$BR" 2>>"$LOG" && git reset -q --hard origin/main && echo "$BR" >> "$H/conflits.txt" && log "conflit : travail local sauvé sur $BR" || log "conflit : push de la branche échoué, travail gardé en local"
+}
+touch "$H/.dernier-pull"
+for i in 1 2 3; do
+  git fetch -q origin 2>>"$LOG" || { log "réseau indisponible"; exit 0; }
+  git rebase -q origin/main >/dev/null 2>>"$LOG" || { sauver_conflit; break; }
+  [ "$MODE" = pull ] && break
+  [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] && break
+  git push -q origin HEAD:main 2>>"$LOG" && { log "poussé $(git rev-parse --short HEAD)"; break; }
+  sleep $((i*2))
+done
 [ "$(git rev-parse HEAD)" != "$OLD" ] && refresh_plugin && log "plugin à jour $(git rev-parse --short HEAD)"
 exit 0

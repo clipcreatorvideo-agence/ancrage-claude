@@ -7,3 +7,4 @@ mkdir -p "$H/scripts" "$H/brouillons"
 cp "$ROOT/scripts/ancrage_cli.py" "$ROOT/scripts/lint_draft.py" "$H/scripts/" 2>/dev/null
 ( bash "$ROOT/hooks/sync.sh" pull & ) >/dev/null 2>&1
 cat "$ROOT/CLAUDE.md"
+[ -s "$H/conflits.txt" ] && echo "⚠ Conflit de partage à fusionner (branches : $(tr '\n' ' ' < "$H/conflits.txt")). Proposer : [1] fusionner maintenant via /ancrage:partager [2] plus tard."
