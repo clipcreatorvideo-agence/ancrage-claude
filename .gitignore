@@ -1,0 +1,6 @@
+.DS_Store
+state.json
+!plugins/ancrage/templates/state.json
+*.env
+*.log
+brouillons/

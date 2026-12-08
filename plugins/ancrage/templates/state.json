@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "maj": null,
+  "couples_traites": [],
+  "pistes": [],
+  "facebook_groups": [
+    {
+      "nom": "Mariage en vue... (49)",
+      "url": null,
+      "taille": null,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "Les Mariages du Pays de la Loire",
+      "url": null,
+      "taille": null,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "Mariages en Ille-et-Vilaine",
+      "url": "https://www.facebook.com/groups/mariagesilleetvilaine/",
+      "taille": 665,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "Mariage en Pays de Loire (Vendée, Loire Atlantique, Maine et Loire, Sarthe)",
+      "url": "https://www.facebook.com/groups/2404239719936126/",
+      "taille": 3300,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "MARIAGES NANTES & ALENTOURS 2027, 2028, 2029",
+      "url": "https://www.facebook.com/groups/2919751294902858/",
+      "taille": 970,
+      "statut": "non_membre",
+      "promo_autorisee": false,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": [],
+      "note": "règle 3 : pas de promotion, répondre aux couples seulement"
+    },
+    {
+      "nom": "Mariage prévu en Vendée",
+      "url": "https://www.facebook.com/groups/1530617203857967/",
+      "taille": 8000,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [
+        "tue"
+      ],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "Mariage en Loire-Atlantique",
+      "url": "https://www.facebook.com/groups/mariage44/",
+      "taille": 7800,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "Mariage Bretagne 2025, 2026, 2027, 2028",
+      "url": null,
+      "taille": null,
+      "statut": "non_membre",
+      "promo_autorisee": true,
+      "jours": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": []
+    },
+    {
+      "nom": "Mariage en Sarthe",
+      "url": null,
+      "taille": 1900,
+      "statut": "non_membre",
+      "promo_autorisee": null,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": [],
+      "note": "lire le règlement après acceptation"
+    },
+    {
+      "nom": "Mariage dans le 35, 44, 49, 53",
+      "url": null,
+      "taille": null,
+      "statut": "non_membre",
+      "promo_autorisee": null,
+      "jours": [],
+      "dernier_post": null,
+      "post_statut": null,
+      "variantes": [],
+      "note": "zone exacte ; introuvable via la recherche de groupes"
+    }
+  ],
+  "blacklist": {
+    "bde_angers": {
+      "stop_definitif": true,
+      "contactes_2026-12-07": [
+        "bde.polytech.angers",
+        "bdeecoangers",
+        "bdeleaangers",
+        "bdellcerangers",
+        "bde.apa",
+        "bdes.esthua",
+        "bde_irssangers",
+        "bde_droit_uco",
+        "bde_alpha",
+        "ae_artsetmetiers_angers"
+      ],
+      "comptes_supprimes": [
+        "bde_ua_histoire",
+        "bde_essca_2024"
+      ],
+      "ne_pas_contacter": [
+        "bdeifepsa",
+        "ifepsa",
+        "fede.uco",
+        "bde_ica",
+        "aesia_angers",
+        "cathocalypse",
+        "ladag_2026"
+      ],
+      "noms_affichage": [
+        "BDE Polytech",
+        "BDE Eco",
+        "BDE LEA",
+        "BDE LLCER",
+        "BDE APA",
+        "BDE Esthua",
+        "IRSS",
+        "BDE Droit Divin",
+        "BDE Alpha",
+        "Arts et Métiers Angers",
+        "IFEPSA",
+        "Fédé UCO",
+        "BDE ICA",
+        "AESIA",
+        "Cathocalypse",
+        "Ladag"
+      ]
+    },
+    "wedding_planners_et_chateaux": {
+      "contact_autorise": false,
+      "wedding_planners": [
+        "Atypical Dreams",
+        "Bliss Moments",
+        "Goldenhour",
+        "Sidoline Wedding & Event Planner",
+        "Hera Events",
+        "rendez-vous.",
+        "Noémie Legrand",
+        "myevenementiel",
+        "Passionnément",
+        "AC Noces",
+        "Les Jours d'Orion",
+        "Instant d'Exception",
+        "W Destination Wedding",
+        "Quatre Saisons",
+        "Agence Don't Panik",
+        "SP Wedding & Event Planner",
+        "Ma Demoiselle Planner",
+        "Orchestral Event & Wedding",
+        "D Day Wedding Planner",
+        "Omnia Agency"
+      ],
+      "chateaux": [
+        "Château de la Tremblaye",
+        "Château du Plessis-Bourré",
+        "Château du Parc Saint-Lambert",
+        "Château de Jallanges",
+        "Château d'Artigny",
+        "Château de Longue Plaine"
+      ]
+    },
+    "personnes": [
+      "Pierre-Olivier Simonet"
+    ]
+  },
+  "lieux_connus": [
+    "Les Chemins de la Rose",
+    "Anjou Golf",
+    "Parc de l'Isle de Briand",
+    "Relais de l'Oudon",
+    "Château des Termelles",
+    "Château de Chanzé",
+    "Château de la Tourlandry",
+    "Domaine du Manoir d'Auvers",
+    "Logis de Boussac",
+    "Les Jardins de l'Anjou",
+    "Domaine de la Tortinière",
+    "Château de La Rolandière"
+  ],
+  "annuaires": {
+    "mariages_net": {
+      "statut": "actif",
+      "galerie": "21 photos décrites, principale gbp-07",
+      "fourchette_prix": "conservée",
+      "faq": "zone élargie",
+      "presentation": "trois passionnés"
+    },
+    "google_business_profile": {
+      "zones_service": 13,
+      "zones_statut": "attente_verification",
+      "post_ete_2027": "attente_verification"
+    },
+    "leboncoin": {
+      "statut": "en_ligne",
+      "titre": "Photographe & vidéaste mariage - Nantes, Angers, Tours, Rennes",
+      "maj": "2026-12-07"
+    },
+    "pagesjaunes": {
+      "statut": "a_creer"
+    },
+    "bark": {
+      "statut": "2 demandes payantes non traitées"
+    }
+  },
+  "instagram": {
+    "compte": "ancragestudio",
+    "quota_dm_jour": 20
+  },
+  "infra": {}
+}

@@ -1,0 +1,7 @@
+{
+  "name": "ancrage-studio",
+  "owner": {"name": "Ancrage Studio"},
+  "plugins": [
+    {"name": "ancrage", "source": "./plugins/ancrage", "description": "Boîte à outils Claude commune d'Ancrage Studio."}
+  ]
+}
