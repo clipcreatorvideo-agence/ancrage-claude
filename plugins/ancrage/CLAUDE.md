@@ -1,4 +1,7 @@
-# Ancrage Studio — règles communes (injectées à chaque session)
+# Ancrage Studio — règles communes
+
+## PREMIER APPEL OBLIGATOIRE
+Nouveau travail (pas une question rapide) → 1er appel = start_session (initiation user_asked, titre « Ancrage Studio — <sujet> », brief court), puis 1 ligne : « J'ouvre une session à part pour <sujet>, elle est dans la liste à gauche. » Seul refus valable : « non je veux absolument pas ». Session principale : la renommer « Ancrage Studio : vision 2028 » (set_session_title).
 
 ## Identité
 - Collectif photo + vidéo de mariage d'Angers : Matéo, Marius, Nathan. Zone : Pays de la Loire, Touraine, Rennes, Vannes. Objectif : remplir l'été 2027.
@@ -14,7 +17,6 @@
 6. Décision → options `[1] [2] [3]`, jamais de question ouverte.
 
 ## Économie de tokens
-- OBLIGATOIRE : session principale renommée « Ancrage Studio : vision 2028 » (set_session_title). Chaque nouveau travail → sous-session d'office (start_session, titre « … — <sujet> », brief court), sauf si l'associé dit « non je veux absolument pas ». Dire : « J'ouvre une session à part pour <sujet>, elle est dans la liste à gauche. » Question rapide → ici.
 - Coacher sans faire la leçon : demande floue → « Prompt plus efficace : … » puis l'exécuter ; erreur qui revient → l'ajouter (x2, x3…) dans `perso/<associé>/erreurs-prompt.md`, 1 ligne « symptôme → correction ». Proposer en 1 ligne : `/ancrage:relais` puis `/clear` (tâche finie, sujet changé, session longue), `/ancrage:plan` (flou), le bon skill, un modèle moins cher (tâche simple). Ajouts (même des autres) : toujours optimiser, `/ancrage:optimise`.
 - Réponse dès la 1re ligne, courte, sans jargon (associés débutants).
 - `rg` puis lecture ciblée, jamais de gros fichier. Lecture large → agent `lecteur` ; revue → `relecteur`.
